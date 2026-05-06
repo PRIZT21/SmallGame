@@ -1,0 +1,10 @@
+#button-el {
+    padding : 20px;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    background-color: red;
+    color: black;
+    font-weight: bold;
+    border-radius: 12px;
+}
